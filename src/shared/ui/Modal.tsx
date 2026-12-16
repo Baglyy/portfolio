@@ -7,10 +7,12 @@ interface ModalProps {
   onClose: () => void;
   label: string;
   children: ReactNode;
+  /** Classe ajoutée au panneau, pour adapter sa taille au contenu. */
+  sheetClassName?: string;
 }
 
 /** Fenêtre modale accessible : Échap, clic sur le fond, focus sur « Fermer », scroll bloqué. */
-export function Modal({ open, onClose, label, children }: ModalProps) {
+export function Modal({ open, onClose, label, children, sheetClassName }: ModalProps) {
   const closeRef = useRef<HTMLButtonElement>(null);
 
   useEffect(() => {
@@ -38,7 +40,7 @@ export function Modal({ open, onClose, label, children }: ModalProps) {
       aria-label={label}
       onClick={(event) => event.target === event.currentTarget && onClose()}
     >
-      <div className={styles.sheet}>
+      <div className={sheetClassName ? `${styles.sheet} ${sheetClassName}` : styles.sheet}>
         <button ref={closeRef} type="button" className={styles.close} onClick={onClose} aria-label="Fermer">
           ×
         </button>

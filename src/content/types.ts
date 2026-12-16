@@ -29,6 +29,8 @@ export interface Profile {
   badges: readonly [Badge, ...Badge[]];
   email: string;
   cvUrl: string;
+  /** Aperçu image du CV (généré depuis le PDF par `npm run cv:preview`). */
+  cvPreview: string;
   socials: {
     linkedin: Link;
     github: Link;

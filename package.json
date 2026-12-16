@@ -10,7 +10,8 @@
     "typecheck": "tsc -b",
     "lint": "eslint .",
     "test": "vitest run",
-    "test:watch": "vitest"
+    "test:watch": "vitest",
+    "cv:preview": "pdftoppm -png -r 200 -singlefile public/media/CV-Nolan-Pecheul.pdf /tmp/cv-preview && magick /tmp/cv-preview.png -quality 90 public/media/CV-Nolan-Pecheul.webp && rm /tmp/cv-preview.png"
   },
   "dependencies": {
     "react": "^19.2.0",

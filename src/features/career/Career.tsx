@@ -63,7 +63,7 @@ export function Career() {
         </aside>
       </div>
 
-      <CvModal open={cvOpen} onClose={closeCv} cvUrl={profile.cvUrl} ownerName={profile.fullName} />
+      <CvModal open={cvOpen} onClose={closeCv} cvUrl={profile.cvUrl} previewUrl={profile.cvPreview} ownerName={profile.fullName} />
     </Section>
   );
 }

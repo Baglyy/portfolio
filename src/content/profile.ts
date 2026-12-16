@@ -18,6 +18,7 @@ export const profile: Profile = {
   ],
   email: 'nolanereac@gmail.com',
   cvUrl: asset('media/CV-Nolan-Pecheul.pdf'),
+  cvPreview: asset('media/CV-Nolan-Pecheul.webp'),
   socials: {
     linkedin: { label: 'LinkedIn', href: 'https://www.linkedin.com/in/nolan-p%C3%A9cheul-59a252318/' },
     github: { label: 'GitHub', href: 'https://github.com/Baglyy' },
