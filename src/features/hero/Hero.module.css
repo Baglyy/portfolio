@@ -89,7 +89,7 @@
 .lead {
   font-size: 18px;
   color: var(--muted);
-  max-width: 500px;
+  max-width: 560px;
   margin: 0 0 34px;
 }
 
@@ -141,4 +141,6 @@
 }
 @media (max-width: 600px) {
   .tagline { min-height: 2.8em; }
+  /* La fin de phrase passe entière à la ligne, sans laisser un mot seul. */
+  .word { display: block; width: fit-content; }
 }

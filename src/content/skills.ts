@@ -4,7 +4,7 @@ export const stats: readonly Stat[] = [
   { value: 8, label: 'projets sur GitHub' },
   { value: 20, suffix: '+', label: 'technologies utilisées' },
   { value: 3, suffix: 'e', label: 'année de BUT' },
-  { value: 2, label: 'langues étrangères' },
+  { value: 2, label: "ans d'alternance" },
 ];
 
 export const marqueeTechnologies: readonly string[] = [

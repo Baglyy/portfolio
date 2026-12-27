@@ -11,8 +11,8 @@ export const profile: Profile = {
     'des applications web',
     'des logiciels complets',
   ],
-  lead: 'Étudiant en BUT Informatique à Vannes. Je transforme un besoin concret en outil simple à utiliser.',
-  photo: { src: asset('media/nolan.png'), alt: 'Portrait de Nolan Pécheul' },
+  lead: "Apprenti développeur chez Arago, je travaille sur une DSP (plateforme d'achat publicitaire) et son interface d'administration, en parallèle de mon BUT Informatique à Vannes.",
+  photo: { src: asset('media/nolan.webp'), alt: 'Portrait de Nolan Pécheul' },
   badges: [
     { icon: '🎓', title: 'BUT Informatique', subtitle: 'IUT de Vannes' },
   ],

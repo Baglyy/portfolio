@@ -17,8 +17,8 @@ export const career: Career = {
     {
       period: 'Septembre 2025 – Juillet 2027',
       title: 'Apprentissage · Arago',
-      place: 'Télétravail',
-      details: ['Agence de publicité'],
+      place: 'Agence de publicité · Télétravail',
+      details: ["Développement d'un logiciel DSP", "Développement d'un dashboard administrateur"],
     },
     {
       period: 'Juillet 2025',
