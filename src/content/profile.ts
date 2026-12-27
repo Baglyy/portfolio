@@ -16,7 +16,7 @@ export const profile: Profile = {
   badges: [
     { icon: '🎓', title: 'BUT Informatique', subtitle: 'IUT de Vannes' },
   ],
-  email: 'nolanereac@gmail.com',
+  email: 'contact@nolanpecheul.fr',
   cvUrl: asset('media/CV-Nolan-Pecheul.pdf'),
   cvPreview: asset('media/CV-Nolan-Pecheul.webp'),
   socials: {
