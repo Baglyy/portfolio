@@ -3,7 +3,7 @@ import type { Career } from './types';
 export const career: Career = {
   education: [
     {
-      period: "2024 – aujourd'hui",
+      period: '2024 – 2027',
       title: 'BUT Informatique',
       place: "IUT de Vannes (56) · Réalisation d'applications : conception, développement, validation",
     },
