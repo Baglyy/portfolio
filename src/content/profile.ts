@@ -4,7 +4,7 @@ import type { Profile } from './types';
 export const profile: Profile = {
   firstName: 'Nolan',
   fullName: 'Nolan Pécheul',
-  status: 'Apprentis chez Arago',
+  status: 'Apprenti chez Arago',
   greeting: "Salut, moi c'est",
   taglinePrefix: 'Je développe',
   taglineWords: [

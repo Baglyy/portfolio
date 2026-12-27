@@ -22,4 +22,5 @@ export const skillGroups: readonly SkillGroup[] = [
   { name: 'Web', items: ['React', 'Vue.js', 'HTML', 'CSS', 'WordPress'] },
   { name: 'Données', items: ['SQL', 'Oracle', 'MySQL', 'phpMyAdmin', 'MongoDB'] },
   { name: 'Outils', items: ['UML', 'IHM', 'GitHub', 'Docker', 'Linux', 'Windows'] },
+  { name: 'IA', items: ['Agents IA', 'Chat IA', 'Machine learning'] },
 ];

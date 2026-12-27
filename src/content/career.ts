@@ -12,35 +12,31 @@ export const career: Career = {
       title: "Bac STI2D, spécialité SIN (Systèmes d'Information et Numérique)",
       place: 'Lycée La Providence, Montauban-de-Bretagne (35) · Obtenu en juin 2024',
     },
-    {
-      period: '2025 · Projet',
-      title: 'Application de gestion des secouristes, JO 2030',
-      place: 'SAÉ du BUT Informatique',
-    },
-    {
-      period: '2024 · Projet',
-      title: 'Serveur roleplay sur GTA',
-      place: 'Modification et maintenance de scripts exploités en jeu',
-    },
   ],
   experience: [
     {
+      period: 'Septembre 2025 – Juillet 2027',
+      title: 'Apprentissage · Arago',
+      place: 'Télétravail',
+      details: ['Agence de publicité'],
+    },
+    {
       period: 'Juillet 2025',
-      title: 'Gestion des rayons · Super U',
+      title: 'Employé de rayon · Super U',
       place: 'Broons (22)',
-      details: ['Mise en rayon', 'Conseil aux clients'],
+      details: ['Gestion des rayons', 'Mise en rayon', 'Conseil aux clients'],
     },
     {
       period: 'Juillet 2024',
       title: 'Agent de production · Mademoiselle Desserts',
-      place: 'Broons (22)',
+      place: 'Usine de Broons (22)',
       details: ['Découpe et emballage des gâteaux'],
     },
     {
       period: 'Juillet – Août 2023',
       title: 'Collecteur de céréales (CDD) · Laguitton',
       place: "Dépôt d'Éréac (22)",
-      details: ['Rénovation et gestion du dépôt', 'Accueil des clients'],
+      details: ["Gestion d'un dépôt", 'Accueil des clients', 'Rénovation du dépôt'],
     },
   ],
   languages: [
