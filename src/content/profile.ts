@@ -9,7 +9,7 @@ export const profile: Profile = {
   taglinePrefix: 'Je développe',
   taglineWords: [
     'des applications web',
-    'des logiciels en Java ou Golang',
+    'des logiciels complets',
   ],
   lead: 'Étudiant en BUT Informatique à Vannes. Je transforme un besoin concret en outil simple à utiliser.',
   photo: { src: asset('media/nolan.png'), alt: 'Portrait de Nolan Pécheul' },

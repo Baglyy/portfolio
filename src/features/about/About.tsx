@@ -12,7 +12,7 @@ export function About() {
       </SectionHeading>
 
       <Reveal as="p" className={styles.intro}>
-        Après un <mark>Bac STI2D spécialité SIN</mark>, je me suis lancé dans le <mark>BUT Informatique</mark>, parcours
+        Après un <mark>Bac STI2D spécialité SIN</mark> (Systèmes d'Information et Numérique), je me suis lancé dans le <mark>BUT Informatique</mark>, parcours
         réalisation d'applications. J'aime les projets complets, de la modélisation jusqu'aux tests.
       </Reveal>
 

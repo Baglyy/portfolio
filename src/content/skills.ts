@@ -1,7 +1,7 @@
 import type { SkillGroup, Stat, Value } from './types';
 
 export const stats: readonly Stat[] = [
-  { value: 5, label: 'projets sur GitHub' },
+  { value: 8, label: 'projets sur GitHub' },
   { value: 20, suffix: '+', label: 'technologies utilisées' },
   { value: 3, suffix: 'e', label: 'année de BUT' },
   { value: 2, label: 'langues étrangères' },

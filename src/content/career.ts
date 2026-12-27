@@ -9,7 +9,7 @@ export const career: Career = {
     },
     {
       period: '2022 – 2024',
-      title: 'Bac STI2D, spécialité SIN',
+      title: "Bac STI2D, spécialité SIN (Systèmes d'Information et Numérique)",
       place: 'Lycée La Providence, Montauban-de-Bretagne (35) · Obtenu en juin 2024',
     },
     {

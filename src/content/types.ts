@@ -56,7 +56,7 @@ export interface SkillGroup {
 }
 
 /** Catégories utilisées par les filtres de projets. */
-export type ProjectCategory = 'java' | 'web';
+export type ProjectCategory = 'java' | 'web' | 'python';
 
 export interface Language {
   name: string;
